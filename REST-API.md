@@ -1,5 +1,3 @@
-# REST API v2.0 Documentation
-
 The REST API provides programmatic access to HUMS. This interface is designed to be intuitive, bulk-friendly, and suitable for managing large numbers of users and roles.
 
 ## Table of Contents
@@ -362,7 +360,7 @@ curl -X PUT "https://your-domain.com/api/rest/users/jsmith3/roles" \
 ### Bulk Upsert Users
 **`POST /api/rest/users/bulk/upsert`**
 
-Create or update multiple users in a single request. This is the **primary endpoint for Airtable automation** as it handles up to 500 users per request.
+Create or update multiple users in a single request.
 
 **Request Body:**
 ```json
@@ -388,7 +386,6 @@ Create or update multiple users in a single request. This is the **primary endpo
 **Limits:**
 - Minimum: 1 user
 - Maximum: 500 users per request
-- Designed for Airtable's 50 query limit with 500+ users
 
 **Behavior:**
 - If user exists: Updates the user
